@@ -1,0 +1,3 @@
+# Enemy Lore
+
+[Text]
